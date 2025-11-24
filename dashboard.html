@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be Well - Ferramentas de controle do bem-estar</title>
+
+    <!-- Chamada do Google Fonts (Quicksand) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="barra-superior">
+        <div class="logo">Be Well</div>
+        <button class="menu-toggle" aria-label="Abrir menu">
+            ☰
+        </button>
+        <nav class="nav">
+            <a href="index.html">Início</a>
+            <a href="dashboard.html" class="ativo">Meu bem-estar</a>
+            <a href="recursos.html">Recursos</a>
+        </nav>
+    </header>
+
+    <main class="layout">
+        <section class="painel">
+            <h1>Controle diário</h1>
+            <p class="subtitulo">Como você está se sentindo no momento?</p>
+
+            <form id="form-humor" class="card form-humor">
+                <div class="campo">
+                    <label for="humor">Humor</label>
+                    <div class="barra-humor">
+                        <span>😟</span>
+                        <input type="range" id="humor" name="humor" min="1" max="5" value="3">
+                        <span>😄</span>
+                    </div>
+                    <small id="label-humor">Neutro (3/5)</small>
+                </div>
+
+                <div class="campo">
+                    <label for="estresse">Nível de estresse</label>
+                    <select name="estresse" id="estresse">
+                        <option value="baixo">Baixo</option>
+                        <option value="normal">Normal</option>
+                        <option value="alto">Alto</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="energia">Nível de energia</label>
+                    <select name="energia" id="energia">
+                        <option value="baixa">Baixa</option>
+                        <option value="normal">Normal</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="obs">Observações (opcional)</label>
+                    <textarea id="obs" name="obs" rows="3" placeholder="Gostaria de contar algo?"></textarea>
+                </div>
+
+                <button type="registrar" class="btn-primario full-width">
+                    Registrar avaliação
+                </button>
+
+                <p id="feedback" class="feedback" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <aside class="painel">
+            <section class="card">
+                <h2>Histórico do dia (simulado)</h2>
+                <ul id="historico-humor" class="lista-historico">
+                    <!-- JS registra aqui as avaliações -->
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Gráfico rápido (simulado)</h2>
+                <p class="subtitulo">
+                    Cada barra representa uma avaliação registrada nessa sessão.
+                </p>
+                <div class="historico-barras" id="historico-barras">
+                    <!-- JS registra as barras aqui -->
+                </div>
+            </section>
+        </aside>
+    </main>
+
+    <footer class="rodape">
+        <p>Dados apenas simulados nesta versão de demonstração.</p>
+    </footer>
+
+    <script src="./js/script.js"></script>    
+</body>
+</html>

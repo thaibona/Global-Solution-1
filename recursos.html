@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be Well - Ferramentas de controle do bem-estar</title>
+
+    <!-- Chamada do Google Fonts (Quicksand) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="barra-superior">
+        <div class="logo">Be Well</div>
+        <button class="menu-toggle" aria-label="Abrir menu">
+            ☰
+        </button>
+        <nav class="nav">
+            <a href="index.html">Início</a>
+            <a href="dashboard.html">Meu bem-estar</a>
+            <a href="recursos.html" class="ativo">Recursos</a>
+        </nav>
+    </header>
+
+    <main class="layout-recursos">
+        <section class="card">
+            <h1>Recursos de apoio</h1>
+            <p class="subtitulo">Veja quais os recursos são oferecidos pela empresa como apoio à saúde mental e bem-estar</p>
+            
+            <div class="recursos-grid">
+                <article class="card-recurso mint-card">
+                    <h2>Respiração guiada 4-4-4</h2>
+                    <p>Um pequeno exercício de respiração para regular o sistema nervoso durante pausas rápidas.</p>
+                    <button id="exer-respira" class="btn-secundario">
+                        Iniciar exercício
+                    </button>
+                    <div class="visual-respira" id="visual-respira">
+                        <div class="respira-circulo"></div>
+                        <p id="instrucao-respirar">Clique em "Iniciar exercício</p>
+                    </div>
+                </article>
+
+                <article class="card-recurso yellow-card">
+                    <h2>Checklist de bem-estar</h2>
+                    <ul class="checklist">
+                        <li>Você se movimentou pelo menos 2 minutos na última hora?</li>
+                        <li>Tomou água nos últimos 30 minutos?</li>
+                        <li>Fez uma pausa longe da tela?</li>
+                        <li>Conseguiu organizar seu dia e definir suas prioridades?</li>
+                    </ul>
+                </article>
+
+                <article class="card-recurso blue-card">
+                    <h2>Profissionais parceiros</h2>
+                    <p>Caso esteja precisando, a empresa conta com psicólogos parceiros para agendamento de horário.</p>
+                </article>
+
+                <article class="card-recurso">
+                    <h2>Dicas rápidas para o dia</h2>
+                    <p id="dica-diaria">
+                        Clique no botão abaixo para gerar uma dica.
+                    </p>
+                    <button id="gerar-dica" class="btn-secundario">
+                        Gerar dica.
+                    </button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

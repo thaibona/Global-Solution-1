@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be Well - Ferramentas de auxílio do bem-estar</title>
+
+    <!-- Chamada do Google Fonts (Quicksand) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- Criando o cabeçalho de navegação -->
+    <header class="barra-superior">
+        <div class="logo">Be Well</div>
+        <button class="menu-toggle" aria-label="Abrir menu">
+            ☰
+        </button>
+        <nav class="nav">
+            <a href="index.html" class="ativo">Início</a>
+            <a href="dashboard.html">Meu bem-estar</a>
+            <a href="recursos.html">Recursos</a>
+        </nav>
+    </header>
+
+    <!-- Criando o hero -->
+    <main class="hero">
+        <section class="conteudo-hero">
+            <h1>Saúde mental e bem-estar no trabalho.</h1>
+            <p>Como forma de auxiliar as empresas e seus colaboradores diante do cenário atual sobre saúde mental e bem-estar no ambiente de trabalho, 
+               a Be Well oferece esta ferramenta como maneira de fazer um acompanhamento mental de todos os envolvidos: tendo acesso somente pelo RH,
+               a empresa oferece ferramentas que contribuam para o cuidado da saúde mental dos funcionários, seja por meio de medidor de humor, por
+               exercício guiado de respiração, dicas que auxiliem durante o dia-a-dia e até mesmo parcerias com profissionais capacitados responsáveis
+               por este tipo de cuidado. 
+            </p>
+            <a class="btn-primario" href="dashboard.html">Fazer avaliação agora</a>
+            <div class="cards">
+                <div class="card-item card-mint">
+                    <h2>Avaliações rápidas e simples</h2>
+                    <p>Responda em segundos como está se sentindo acompanhe o seu bem-estar.</p>
+                </div>
+                <div class="card-item card-peach">
+                    <h2>Visual interativo</h2>
+                    <p>Gráficos mostram seu monitoramento ao longo da semana.</p>
+                </div>
+                <div class="card-item card-yellow">
+                    <h2>Recursos de apoio</h2>
+                    <p>Acesse técnicas de respiração, pausas guiadas e outras ferramentas de suporte.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Criando o conteúdo lateral -->
+        <aside class="hero-preview">
+            <div class="preview-card blue-preview">
+                <h3>Resumo do dia:</h3>
+                <div class="resumo-dia">
+                    <ul>
+                        <li><strong>Média de humor:</strong> 😊 4/5</li>
+                        <li><strong>Estresse: </strong>Moderado</li>
+                        <li><strong>Energia: </strong>Boa</li>
+                    </ul>
+                </div>
+                <p class="preview-note">Que tal uma pausa para uma respiração guiada?</p>
+                <a href="recursos.html" class="link-inline">Ver os recursos →</a>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Criando o rodapé -->
+     <footer class="rodape">
+        <p>Be Well - Ferramentas de auxílio do bem-estar: Protótipo acadêmico de monitoramento da saúde mental no trabalho.</p>
+     </footer>
+
+     <script src="./js/script.js"></script>
+</body>
+
+</html>

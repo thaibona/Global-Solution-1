@@ -1,0 +1,543 @@
+/* Criando as variáveis */
+:root {
+    --bg: #dff7f1;
+    --bg-card: #fefefc;
+    --botao-principal: #2f7c89;
+    --primary-soft: #cfefe1;
+    --yellow-card: #f5c26b;
+    --yellow-soft: #f7eec6;
+    --green-soft: #b7e4cf;
+    --blue-card: #d8eafe;
+    --text: #1f5373;
+    --text-soft: #55758a;
+    --mint-card: #cfefe1;
+    --peach-card: #f7d9c4;
+    --linhas-bordas: #e3e7e2;
+    --danger: #e57373;
+    --shadow-soft: 0 8px 20px rgba(15, 23, 42, 0.06);
+    --radius-lg: 16px;
+    --radius-md: 10px;
+    --transition: 0.2s ease;
+    --max-width: 1100px;
+    --alt-cabeçalho: 64px;
+    --alt-rodape: 60px;
+    --espaçamento: 1.5rem;
+}
+
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Quicksand", sans-serif;
+}
+
+/* Definindo regras gerais para o body */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Definindo barra superior */
+.barra-superior {
+    height: var(--alt-cabeçalho);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.25rem;
+    background: var(--bg-card);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgb(0, 0, 0, 0.03);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* Definindo a logo */
+.logo {
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: var(--botao-principal);
+    font-size: 1.3rem;
+}
+
+/* Definindo a barra superior de navegação */
+.nav {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Definindo os links da barra de navegação */
+.nav a {
+    text-decoration: none;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    color: var(--text-soft);
+    transition: background var(--transition), color var(--transition);
+}
+
+/* Definindo efeito quando o mouse ficar em cima */
+.nav a:hover {
+    background: var(--primary-soft);
+    color: var(--botao-principal);
+}
+
+/* Definindo o botão de navegação ativo */
+.nav a.ativo {
+    background: var(--botao-principal);
+    color: var(--bg-card);
+}
+
+/* Menu toggle */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+/* Definições gerais Hero (index) */
+.hero {
+    max-width: var(--max-width);
+    margin: 1.5rem auto 1.8rem;
+    padding: 0 1.25rem 1.25rem;
+    display: grid;
+    gap: 1.5rem;
+}
+
+/* Definições hero */
+.conteudo-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.hero p {
+    color: var(--text-soft);
+    max-width: 34rem;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Definindo o botão */
+.btn-primario, .btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: 0.7rem 1.7rem;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    text-decoration: none;
+    transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition);
+}
+
+.btn-primario {
+    background: #4da5a8;
+    color: var(--bg-card);
+    box-shadow: var(--shadow-soft);
+}
+
+.btn-primario:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 16px 32px rgba(19, 83, 96, 0.25);
+}
+
+.btn-secundario {
+    background-color: var(--mint-card);
+    color: var(--botao-principal);
+    border: 1px solid var(--text-soft);
+    display: block;
+    margin: 1rem auto;
+}
+
+.btn-secundario:hover {
+    background-color: var(--bg-card);
+}
+
+/* Definindo os cards */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+}
+
+.card-item {
+    border-radius: var(--radius-md);
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--linhas-bordas);
+    background: var(--bg-card);
+}
+
+.card-item h2 {
+    font-size: 1.1rem;
+}
+
+.card-item p {
+    font-size: 1rem;
+    color: var(--text-soft);
+}
+
+/* Definindo cada card separado */
+.card-mint {
+    background-color: var(--mint-card);
+}
+
+.card-peach {
+    background-color: var(--peach-card);
+}
+
+.card-yellow {
+    background-color: var(--yellow-soft);
+}
+
+/* Definindo conteúdo lateral */
+.hero-preview {
+    display: flex;
+    align-items: center;
+}
+
+.preview-card {
+    border-radius: 26px;
+    padding: 1.4rem 1.3rem;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgb(0, 0, 0, 0.3);
+    background-color: var(--bg-card);
+}
+
+.blue-preview {
+    background-color: var(--blue-card);
+}
+
+.preview-card h3 {
+    margin-bottom: 0.7rem;
+}
+
+.resumo-dia {
+    background-color: var(--blue-card);
+    border-radius: 16px;
+    padding: 0.8rem 1rem;
+    border: 1px solid rgb(255, 255, 255, 0.7);
+    margin-bottom: 0.7rem;
+}
+
+.preview-card ul {
+    list-style: none;
+}
+
+.preview-card li {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.preview-note {
+    font-size: 0.9rem;
+    color: var(--text-soft);
+    margin-bottom: 0.5rem;
+}
+
+.link-inline {
+    font-size: 1rem;
+    color: var(--botao-principal);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-inline:hover {
+    text-decoration: underline;
+}
+
+/* Layout dashboard/recursos */
+.layout {
+    max-width: var(--max-width);
+    margin: 1.5rem auto;
+    padding: 0 1.25rem 1.25rem;
+    display: grid;
+    gap: var(--espaçamento);
+}
+
+.layout-recursos {
+    max-width: var(--max-width);
+    margin: 1.5rem auto;
+    padding: 0 1.25rem 1.25rem;
+}
+
+.painel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.subtitulo {
+    font-size: 1rem;
+    color: var(--text-soft);
+    line-height: 1.6;
+}
+
+/* Definindo cards gerais */
+.card {
+    background-color: var(--peach-card);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgb(0, 0, 0, 0.03);
+}
+
+/* Definindo formulário */
+.form-humor {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+label {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+#label-humor {
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Ajustando barra de humor */
+input[type="range"] {
+    width: 100%;
+}
+
+.barra-humor {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.barra-humor span {
+    font-size: 1.2rem;
+}
+
+/* Ajustando caixa de texto e caixa de seleção */
+select, textarea {
+    border-radius: 999px;
+    border: 1px solid var(--linhas-bordas);
+    padding: 0.5rem 0.8rem;
+    background-color: var(--bg-card);
+}
+
+textarea {
+    border-radius: 12px;
+    resize: vertical;
+}
+
+.feedback {
+    font-size: 0.9rem;
+    color: var(--text-soft);
+}
+
+/* Definindo o histórico */
+.lista-historico {
+    list-style: none;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.45rem;
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 0.2rem;
+}
+
+.lista-historico li {
+    font-size: 0.9rem;
+    border-radius: 999px;
+    padding: 0.45rem;
+    background-color: var(--mint-card);
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6rem;
+    align-items: center;
+}
+
+.lista-historico span {
+    color: var(--text-soft);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.historico-barras {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.4rem;
+    min-height: 120px;
+}
+
+.historico-barras .barra {
+    flex: 1;
+    min-width: 10px;
+    border-radius: 999px 999px 0 0;
+    background-color: #4da5a8;
+    position: relative;
+}
+
+.historico-barras .barra::after {
+    content: attr(data-label);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translate(-50%, -4px);
+    font-size: 0.9rem;
+    color: var(--text-soft);
+}
+
+/* Definindo página de recursos */
+.recursos-grid {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.card-recurso {
+    background-color: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 1rem;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgb(0, 0, 0, 0.03);
+    line-height: 1.3;
+    text-align: justify;
+}
+
+.card-recurso h2 {
+    text-align: center;
+}
+
+.mint-card {
+    background-color: var(--mint-card);
+}
+
+.yellow-card {
+    background-color: var(--yellow-soft);
+}
+
+.blue-card {
+    background-color: var(--blue-card);
+}
+
+.card-recurso h2 {
+    margin-bottom: 0.4rem;
+}
+
+.checklist {
+    margin-top: 0.6rem;
+    padding-left: 1.1rem;
+    font-size: 1rem;
+}
+
+.checklist li {
+    margin-bottom: 0.25rem;
+}
+
+/* Respiração guiada */
+
+.visual-respira {
+    margin-top: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.respira-circulo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #4da5a8;
+    box-shadow: 0 0 0 6px rgba(77, 165, 168, 0.22);
+    animation: pulse 3s infinite ease-in-out paused;
+}
+
+.visual-respira.active .respira-circulo {
+    animation-play-state: running;
+}
+
+#instrucao-respirar {
+    font-size: 1rem;
+    color: var(--text-soft);
+}
+
+/* Rodapé (footer) */
+.rodape {
+    height: var(--alt-rodape);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: var(--text-soft);
+    margin-top: auto;
+}
+
+/* Animação */
+@keyframes pulse {
+    0% {transform: scale(0.9);}
+    50% {transform: scale(1.08);}
+    100% {transform: scale(0.9);}
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+    .hero {
+        grid-template-columns: 1.35fr 1fr;
+        align-items: center;
+    }
+
+    .layout {
+        grid-template-columns: 1.3fr 1fr;
+    }
+
+    .recursos-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Navegação mobile */
+@media (max-width: 768px) {
+    .nav {
+        position: absolute;
+        top: var(--alt-cabeçalho);
+        left: 0;
+        right: 0;
+        background-color: var(--bg-card);
+        flex-direction: column;
+        padding: 0.7rem 1.25rem 1rem;
+        display: none;
+        border-bottom: 1px solid rgb(0, 0, 0, 0.03);
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+    }
+
+    .hero-preview {
+        order: -1;
+    }
+}
